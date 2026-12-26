@@ -1,8 +1,8 @@
 # 支持 J5 Film Studio
 
-<a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" width="260" alt="Ko-fi 自由打賞 · Buy me a coffee"></a>
-
 [繁體中文](README.md) · [简体中文](README.zh-CN.md)
+
+<a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" align="right" width="144" alt="Ko-fi 自由打賞 · Buy me a coffee"></a>
 
 如果你喜歡 J5 Film Studio，歡迎到 [Ko-fi 自由打賞，請 Melvin Kuo 喝杯咖啡](https://ko-fi.com/melvinkuo/?kofiwidget=true&hidefeed=true&widget=true&embed=true)，支持後續開發與實機測試。
 

@@ -1,8 +1,8 @@
 # J5 Film Studio
 
-<a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" width="260" alt="Ko-fi 自由打賞 · Buy me a coffee"></a>
-
 [简体中文](README.zh-CN.md) · [刷機教學](#刷機教學) · [Ko-fi 自由打賞](https://ko-fi.com/melvinkuo/?kofiwidget=true&hidefeed=true&widget=true&embed=true) · [其他支持方式](SUPPORT.md) · [回報問題](https://github.com/melvin0kuo/J5-Film-Studio/issues)
+
+<a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" align="right" width="144" alt="Ko-fi 自由打賞 · Buy me a coffee"></a>
 
 為 Nikon 1 J5 C1.01 開發的非官方底片風格實驗。從機身 Film 選單瀏覽三頁共十二款風格，調整色彩、顆粒與日期印記。另有 macOS 編輯器，可預覽及編輯自訂配方。
 

@@ -1,6 +1,8 @@
 # J5 Film Studio
 
-[繁體中文](README.md) · [刷机教程](#刷机教程) · [☕ Ko-fi 给小费](https://ko-fi.com/melvinkuo/?kofiwidget=true&hidefeed=true&widget=true&embed=true) · [其他支持方式](SUPPORT.md) · [反馈问题](https://github.com/melvin0kuo/J5-Film-Studio/issues)
+<a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" width="260" alt="Ko-fi 自由打赏 · Buy me a coffee"></a>
+
+[繁體中文](README.md) · [刷机教程](#刷机教程) · [Ko-fi 自由打赏](https://ko-fi.com/melvinkuo/?kofiwidget=true&hidefeed=true&widget=true&embed=true) · [其他支持方式](SUPPORT.md) · [反馈问题](https://github.com/melvin0kuo/J5-Film-Studio/issues)
 
 面向 **尼康 Nikon 1 J5 C1.01** 的非官方胶片模拟实验。项目包含机内胶片选择界面、色彩与颗粒处理代码，以及用于调整配方的 macOS 编辑器。
 

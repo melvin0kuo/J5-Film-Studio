@@ -1,0 +1,33 @@
+J5 Film Studio — Noncommercial Attribution License 1.0
+Copyright (c) 2026 melvin0kuo. All rights reserved except as granted below.
+
+1. Scope. This license covers only original code, configuration and documentation
+in this repository for which melvin0kuo holds the relevant rights. It excludes
+both stage-export.c adapters, third-party works, and any material governed by
+another license. See THIRD_PARTY.md. No additional restrictions are imposed
+on GPL or Creative Commons material. No ownership is transferred.
+
+2. Grant. Subject to these conditions, you may use, copy, study, modify, and
+redistribute the covered work, in source or compiled form, worldwide and
+royalty-free, solely for noncommercial purposes.
+
+3. Commercial use requires prior separate written permission from melvin0kuo.
+Commercial use includes selling the covered work or its derivatives, bundling
+them with paid products, providing paid installation or modification services,
+and using them in a business for commercial advantage or compensation.
+
+4. Keep this license and all applicable copyright and attribution notices with
+every copy you distribute. Prominently credit "J5 Film Studio by melvin0kuo"
+and link to https://github.com/melvin0kuo/J5-Film-Studio in the README or
+accompanying documentation, including for binaries. Mark modified files as
+changed. When sharing modifications, identify the modifier, date and material
+changes, state that the work is derived from this project, and pass these
+conditions on for the covered portions. Do not imply endorsement.
+
+5. These permissions terminate automatically on breach. Nothing here limits
+statutory exceptions or rights granted independently by third parties.
+No trademark rights or permission to redistribute Nikon firmware are granted.
+
+6. THE WORK IS PROVIDED AS IS, WITHOUT WARRANTY OF ANY KIND. TO THE EXTENT
+PERMITTED BY LAW, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, LOSS,
+DEVICE DAMAGE OR OTHER LIABILITY ARISING FROM THE WORK OR ITS USE.

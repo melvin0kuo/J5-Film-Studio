@@ -1,0 +1,7 @@
+{
+  "profiles": [
+    {"id": "fuji_soft", "contrast": 0, "brightness": 0, "saturation": 0, "hue": 0, "warmth": 0, "knots": [49, 2090, 4160, 6180, 8008]},
+    {"id": "leica_vivid", "contrast": 2, "brightness": 0, "saturation": 2, "hue": 0, "warmth": 0, "knots": [0, 1655, 4145, 6603, 8190]},
+    {"id": "kodak_warm", "contrast": 0, "brightness": 0, "saturation": 1, "hue": 0, "warmth": 2, "knots": [24, 1984, 4210, 6336, 8050]}
+  ]
+}

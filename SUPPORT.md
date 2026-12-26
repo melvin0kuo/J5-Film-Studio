@@ -1,0 +1,16 @@
+# 支持 J5 Film Studio
+
+[繁體中文](README.md) · [简体中文](README.zh-CN.md)
+
+如果你喜歡這個專案，歡迎自由打賞。Ko-fi 與 Buy Me a Coffee 收款頁尚未開放。為避免誤付，請以本頁日後公布的連結為準。
+
+打賞完全自願，無須付費即可依授權使用原始碼。打賞不包含商業授權、代刷服務或韌體下載。
+
+## 其他支持方式
+
+- 在 [GitHub](https://github.com/melvin0kuo/J5-Film-Studio) 給專案一顆 Star，或分享給同樣使用 Nikon 1 J5 的朋友。
+- [回報問題](https://github.com/melvin0kuo/J5-Film-Studio/issues/new)時，附上程式版本、操作步驟、預期與實際結果。請勿上傳韌體、序號或含定位資訊的照片。
+
+## 简体中文
+
+自愿打赏渠道尚未开通。项目源码可按许可证免费使用，打赏不提供商业授权、代刷或固件下载。欢迎点 Star、分享项目，或在 Issues 中反馈使用体验。

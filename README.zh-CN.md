@@ -2,8 +2,6 @@
 
 [繁體中文](README.md) · [刷机教程](#刷机教程) · [Ko-fi 自由打赏](https://ko-fi.com/melvinkuo/?kofiwidget=true&hidefeed=true&widget=true&embed=true) · [其他支持方式](SUPPORT.md) · [反馈问题](https://github.com/melvin0kuo/J5-Film-Studio/issues)
 
-<a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" align="right" width="144" alt="Ko-fi 自由打赏 · Buy me a coffee"></a>
-
 面向 **尼康 Nikon 1 J5 C1.01** 的非官方胶片模拟实验。项目包含机内胶片选择界面、色彩与颗粒处理代码，以及用于调整配方的 macOS 编辑器。
 
 > **当前提供研究源码，没有可直接刷入的稳定固件。** 有用户反馈更新后只能看到原机的 Origin 菜单。该问题尚未确认修复。若相机无法启动或进入更新菜单，目前没有经过验证的恢复办法。
@@ -73,3 +71,9 @@ python -m unittest -v test_film_helper
 > 本作品修改自 [J5 Film Studio by melvin0kuo](https://github.com/melvin0kuo/J5-Film-Studio)。
 
 感谢 XCQi、Kai Chang、HNGSeries 和其他上游作者。两个 stage-export.c 文件采用 GPL-2.0，第三方内容按各自许可处理。详见[来源与授权说明](THIRD_PARTY.md)。
+
+---
+
+<p align="right">
+  <a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" width="144" alt="Ko-fi 自由打赏 · Buy me a coffee"></a>
+</p>

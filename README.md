@@ -2,8 +2,6 @@
 
 [简体中文](README.zh-CN.md) · [刷機教學](#刷機教學) · [Ko-fi 自由打賞](https://ko-fi.com/melvinkuo/?kofiwidget=true&hidefeed=true&widget=true&embed=true) · [其他支持方式](SUPPORT.md) · [回報問題](https://github.com/melvin0kuo/J5-Film-Studio/issues)
 
-<a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" align="right" width="144" alt="Ko-fi 自由打賞 · Buy me a coffee"></a>
-
 為 Nikon 1 J5 C1.01 開發的非官方底片風格實驗。從機身 Film 選單瀏覽三頁共十二款風格，調整色彩、顆粒與日期印記。另有 macOS 編輯器，可預覽及編輯自訂配方。
 
 **目前提供研究原始碼。** 曾有實機更新後只顯示原生 Origin 選單的回報，目前沒有確認此版本已修復。離線測試無法保證機身可開機、選單可用或 NEF 處理結果。若相機無法進入更新選單，沒有已驗證的復原方式。請勿把建置產物直接當成穩定更新檔。
@@ -85,3 +83,9 @@ python menu-experiment/film-shelf-prototype/stage_package.py --help
 > 本作品修改自 [J5 Film Studio by melvin0kuo](https://github.com/melvin0kuo/J5-Film-Studio)。修改者 ○○，日期 YYYY-MM-DD，變更內容為 ○○。
 
 感謝 XCQi 的 J5 韌體基底、Kai Chang 的語言修正、HNGSeries 的 M-Film 與其他上游貢獻者。兩個 stage-export.c 依 GPL-2.0 提供，第三方權利與例外詳見[來源聲明](THIRD_PARTY.md)。商用授權洽詢可透過 [GitHub Issues](https://github.com/melvin0kuo/J5-Film-Studio/issues) 聯絡，請勿公開個資。
+
+---
+
+<p align="right">
+  <a href="https://ko-fi.com/melvinkuo/?kofiwidget=true&amp;hidefeed=true&amp;widget=true&amp;embed=true"><img src="docs/kofi3.png" width="144" alt="Ko-fi 自由打賞 · Buy me a coffee"></a>
+</p>
